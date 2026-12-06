@@ -4,13 +4,9 @@
  * with why you're excited to be learning React.
  */
 import ReactDOM from "react-dom/client"
+import MainContent from "./mainContent"
 
 const root = ReactDOM.createRoot(document.getElementById("root"))
-root.render(<div>
-               <p>Hello</p>
-               <ul>
-                 <li>It is for FE development</li>
-                 <li>It is to be able to do web development</li>
-                 <li>It is cool</li>
-               </ul>
-            </div>)
+root.render(
+    <MainContent />
+)
