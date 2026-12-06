@@ -4,9 +4,15 @@
  * with why you're excited to be learning React.
  */
 import ReactDOM from "react-dom/client"
-import MainContent from "./mainContent"
+import MainContent from "./components/mainContent"
+import Heading from "./components/heading"
+import Footer from "./components/footer"
 
 const root = ReactDOM.createRoot(document.getElementById("root"))
 root.render(
-    <MainContent />
+    <div id="components">
+        <Heading />
+        <MainContent />
+        <Footer name="Avishek Datta" />
+    </div>
 )
