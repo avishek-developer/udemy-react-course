@@ -11,6 +11,7 @@ import Footer from "./components/footer"
 const root = ReactDOM.createRoot(document.getElementById("root"))
 root.render(
     <div id="components">
+        <img src="/src/assets/react-logo.png"/>
         <Heading />
         <MainContent />
         <Footer name="Avishek Datta" />
